@@ -29,6 +29,13 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
+**Keywords:** local-first bookmark manager for Mac · private AI second brain · chat with your
+bookmarks (RAG) · Twitter/X bookmarks, Hacker News, YouTube and Instagram saves in one
+searchable library · Raindrop and Pocket alternative · runs on Claude Code or Codex ·
+offline-capable · Tauri 2 + Rust + Node + React · Apple Silicon.
+
+*Last updated 29 Nov 2026 · current release v1.2.0.*
+
 A native macOS app that gathers everything you bookmark into one searchable,
 categorised, listenable library. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you

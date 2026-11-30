@@ -29,8 +29,13 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
+A **local-first, privacy-friendly macOS bookmark manager** that gathers everything you
+save — X (Twitter) bookmarks, Hacker News, YouTube playlists, Instagram saves and loose
+links — into one searchable, categorised, listenable library. Think *read-it-later app
+meets personal knowledge base*, with **AI chat over your bookmarks** (RAG-style, with
+citations) and **AI podcast digests**, built with **Tauri 2 + Rust + React + Node** for
+Apple Silicon. A native alternative to cloud bookmark tools, with **no API key, no
+account and no upload**. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
 already have installed.
 
@@ -616,6 +621,12 @@ This app stands on other people's work. Thank you.
 
 Built on [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks),
 the browser build of the same app.
+
+<sub>**Topics:** bookmark manager · read-it-later · second brain · local-first · offline-first ·
+on-device AI · Claude Code · Codex CLI · MCP-ready · Tauri · macOS app · Apple Silicon ·
+X/Twitter bookmarks · Hacker News · YouTube Watch Later · Instagram saved posts ·
+personal knowledge management · AI podcast.<br>
+Last updated 30 Nov 2026 · v1.2.0.</sub>
 
 <sub>Screenshots show the bundled sample collection plus public Hacker News stories,
 3Blue1Brown's public playlists and a few web links — not real bookmark data. The

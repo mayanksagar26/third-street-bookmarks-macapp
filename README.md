@@ -27,6 +27,8 @@
   <img src="https://img.shields.io/badge/license-MIT-black" alt="MIT">
 </p>
 
+<p align="center"><sub>Keywords: macOS bookmark manager · local-first · Tauri 2 · Rust · Claude Code · Codex CLI · MCP-ready · Hacker News · X (Twitter) bookmarks · YouTube playlists · Instagram saves · offline AI categorisation · podcast digest · privacy-first · no API key · Apple Silicon</sub><br><sub>Last updated: 2 December 2026 · v1.2.0</sub></p>
+
 ![The feed](docs/screenshots/02-feed.png)
 
 A native macOS app that gathers everything you bookmark into one searchable,

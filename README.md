@@ -27,6 +27,10 @@
   <img src="https://img.shields.io/badge/license-MIT-black" alt="MIT">
 </p>
 
+<p align="center">
+  <sub>Updated 4 December 2026 · local-first bookmark manager · Mac app for X (Twitter), Hacker News, YouTube and Instagram bookmarks · private AI chat with Claude Code or Codex · Tauri 2 + Rust + React</sub>
+</p>
+
 ![The feed](docs/screenshots/02-feed.png)
 
 A native macOS app that gathers everything you bookmark into one searchable,

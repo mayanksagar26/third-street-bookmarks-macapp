@@ -34,6 +34,10 @@ categorised, listenable library. Everything stays on your Mac. The AI features �
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
 already have installed.
 
+**Keywords:** local-first · privacy-first · AI bookmark manager · Tauri 2 · Claude Code · Codex CLI · chat with your bookmarks · X/Twitter, Hacker News, YouTube & Instagram saves · macOS (Apple Silicon)
+
+*Last updated: 5 December 2026 · current release v1.2.0*
+
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
 > open the same collection with the same read and favourite history.

@@ -29,6 +29,15 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
+**Third Street Bookmarks** is a local-first, privacy-first **bookmark manager for macOS**
+and a self-hosted alternative to Pocket, Raindrop and Instapaper. It syncs your **X (Twitter)
+bookmarks**, **Hacker News** favourites, **YouTube** playlists and **Instagram** saves into one
+library with full-text search, **AI chat over your bookmarks** (RAG, with citations), an
+**AI podcast** of your reading list and **MCP** support, powered by **Claude Code** or **Codex CLI**.
+Built with Tauri 2, Rust, React and Node on Apple Silicon.
+
+<sub>Last updated: 6 December 2026 · current release v1.2.0</sub>
+
 A native macOS app that gathers everything you bookmark into one searchable,
 categorised, listenable library. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you

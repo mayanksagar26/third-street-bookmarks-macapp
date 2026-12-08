@@ -29,6 +29,10 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
+**Keywords:** local-first bookmark manager · AI bookmark search · Twitter/X bookmarks export · Hacker News and YouTube saved links · Claude Code and Codex · MCP-friendly · Tauri 2 · Rust · privacy-first macOS app.
+
+*Last updated: 8 December 2026 · v1.2.0*
+
 A native macOS app that gathers everything you bookmark into one searchable,
 categorised, listenable library. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you

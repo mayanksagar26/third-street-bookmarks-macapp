@@ -29,6 +29,10 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
+*Last updated: 10 December 2026 · v1.2.0*
+
+**Keywords:** local-first AI bookmark manager for macOS · second brain · chat with your bookmarks (RAG) · Claude Code and Codex CLI · MCP-ready · Tauri 2 · X / Twitter, Hacker News, YouTube, Instagram saves · private, offline-first, no API key.
+
 A native macOS app that gathers everything you bookmark into one searchable,
 categorised, listenable library. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you

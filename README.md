@@ -27,6 +27,8 @@
   <img src="https://img.shields.io/badge/license-MIT-black" alt="MIT">
 </p>
 
+<p align="center"><sub>Local-first AI bookmark manager for macOS · Tauri 2 · Claude Code &amp; Codex CLI · MCP-ready · private, no API key · updated December 2026</sub></p>
+
 ![The feed](docs/screenshots/02-feed.png)
 
 A native macOS app that gathers everything you bookmark into one searchable,

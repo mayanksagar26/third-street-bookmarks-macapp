@@ -34,6 +34,16 @@ categorised, listenable library. Everything stays on your Mac. The AI features �
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
 already have installed.
 
+**Why it exists:** a local-first, privacy-first second brain for your saved links.
+It is a Tauri 2 + Rust + Node + React desktop app that searches your X (Twitter)
+bookmarks, Hacker News favourites, YouTube playlists and Instagram saves with
+semantic search, RAG-style chat that cites sources, and AI podcast digests, all
+driven by your own Claude Code or Codex CLI (no API key, no cloud, no account).
+It is also an example of the *bring-your-own-agent* pattern: the app shells out to
+the coding agent you already pay for instead of shipping a model.
+
+*Last updated: 14 December 2026 · current release v1.2.0 · Apple Silicon, macOS 11+*
+
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
 > open the same collection with the same read and favourite history.

@@ -29,6 +29,8 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
+<sub>**Keywords:** macOS bookmark manager · local-first · privacy-first · Tauri 2 · Rust · AI chat over your bookmarks (RAG) · Claude Code · Codex · podcast digests · Hacker News · YouTube · X/Twitter · Instagram · *Last updated 19 Dec 2026*</sub>
+
 A native macOS app that gathers everything you bookmark into one searchable,
 categorised, listenable library. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you

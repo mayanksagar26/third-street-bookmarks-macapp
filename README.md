@@ -29,6 +29,14 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
+**Third Street Bookmarks** is a local-first, privacy-first **macOS bookmark manager** built
+with Tauri, Rust and React. It syncs your **X (Twitter) bookmarks**, Hacker News, YouTube and
+Instagram saves into one searchable, **AI-categorised** library, with **chat over your
+bookmarks** and **podcast-style audio digests**, powered by your own **Claude Code** or
+**OpenAI Codex CLI**. No API key, no cloud, no account. Your **second brain** stays on your Mac.
+
+<sub>Last updated: 20 December 2026 · Latest release: v1.2.0 · Apple Silicon</sub>
+
 A native macOS app that gathers everything you bookmark into one searchable,
 categorised, listenable library. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you

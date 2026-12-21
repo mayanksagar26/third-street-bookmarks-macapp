@@ -29,8 +29,10 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
+A native macOS app and **local-first bookmark manager with AI search**. It gathers your
+Twitter/X bookmarks, Hacker News favourites, YouTube playlists, Instagram saves and links
+into one searchable, categorised, listenable library, with chat over your bookmarks (RAG)
+and podcast digests. Everything stays on your Mac. The AI features —
 chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
 already have installed.
 
@@ -621,3 +623,5 @@ the browser build of the same app.
 3Blue1Brown's public playlists and a few web links — not real bookmark data. The
 Instagram entries are fixtures in the export's shape, and the API key shown is a
 placeholder.</sub>
+
+<sub>Keywords: bookmark manager · Twitter/X bookmarks export · Hacker News · YouTube playlists · Instagram saved posts · local-first · privacy-first · offline AI · Claude Code · Codex CLI · Tauri 2 · Rust · macOS · Apple Silicon · semantic search · AI chat with your bookmarks · read-it-later</sub>

@@ -5,9 +5,9 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
-  <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
-  X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  <strong>A local-first bookmark manager for macOS, with AI chat over everything you save.</strong><br>
+  X (Twitter) bookmarks, Hacker News, YouTube, Instagram saved posts and any link, in one searchable library.<br>
+  AI runs on your own Claude Code or Codex CLI. No AI API key, no account.
 </p>
 
 <p align="center">
@@ -29,10 +29,17 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+**Third Street Bookmarks** is a free, open-source (MIT) Mac app built with Tauri and React
+that gathers everything you bookmark into one categorised library you can search, read
+and listen to.
+
+- **One inbox for saved content**: X, Hacker News, YouTube, Instagram and loose links
+- **Chat with your bookmarks**: plain-English questions, answers that cite what they used
+- **Podcast digests**: listen to any slice of your collection
+- **Automatic categorising**: keyword rules, Claude, Codex, or a local model trained on your labels
+- **Local-first**: your library is stored in `~/.tsb/` on your Mac
+
+<sub>Latest release: v1.2.0 · README last updated: 22 December 2026</sub>
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
@@ -42,6 +49,7 @@ already have installed.
 
 ## Contents
 
+- [FAQ](#faq) — price, privacy, what you need
 - [Install](#install) — download, with your coding CLI, or by hand
 - [What it looks like](#what-it-looks-like)
 - [Sources](#sources) — X, Hacker News, YouTube, Instagram, links
@@ -52,6 +60,28 @@ already have installed.
 - [Known gaps](#known-gaps)
 - [Roadmap](#roadmap)
 - [Credits](#credits)
+
+---
+
+## FAQ
+
+**How do I search my X (Twitter) bookmarks on a Mac?**
+Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli), then search them
+here or ask about them in chat.
+
+**Is it free?** Yes, the app is MIT licensed. AI features use the Claude Code or Codex
+access you already have.
+
+**Do I need an API key?** Not for AI. Importing a public YouTube playlist needs a YouTube
+API key; ElevenLabs or Sarvam voices are optional.
+
+**Is my data private?** Your library stays on your Mac. When you use an AI feature, the
+bookmark text it needs goes to the provider behind your CLI (Anthropic or OpenAI), and
+the optional cloud voices receive the text they read aloud. See
+[Security model](#security-model).
+
+**Does it run on Windows, Linux or Intel Macs?** It is a macOS app. The download is for
+Apple Silicon; Intel Macs can build from source.
 
 ---
 
@@ -550,7 +580,7 @@ These are real and worth fixing before this goes to anyone else's machine:
   but it should be consistent.
 - **`better-sqlite3` is a native module** compiled for this machine's architecture. A
   universal build needs it rebuilt for both, or the server ported to Rust.
-- **Tests cover the ingest layer only.** `npm test` runs 81 cases: id namespacing, the
+- **Tests cover the ingest layer only.** `npm test` runs 95 cases: id namespacing, the
   merge rules and the four parsers, plus the Markdown renderer and the sorts — the parts
   with real logic, and where both bugs found while building this actually lived. The
   sidecar logic and the routes have none.

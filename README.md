@@ -5,9 +5,10 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
-  <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
+  <strong>A local-first bookmark manager for macOS with AI chat, powered by Claude Code or Codex.</strong><br>
+  Everything you bookmark, in one place you can search, read and listen to.<br>
   X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  No AI API key and no account. Your library is stored on your Mac.
 </p>
 
 <p align="center">
@@ -29,10 +30,18 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+**Third Street Bookmarks** is an open-source (MIT) Tauri app for personal knowledge
+management. Use it to:
+
+- **Search your X (Twitter) bookmarks** alongside Hacker News, YouTube, Instagram and web links
+- **Chat with your bookmarks** and get answers that cite what you saved
+- **Turn saved items into a podcast** digest
+- **Organise offline** with keyword rules or a local model trained on your own labels
+
+The AI features run through the Claude Code or Codex CLI you already have, so the
+bookmark text they work on goes to that provider.
+
+<sub>Latest release: v1.2.0 (Apple Silicon) · README updated 23 December 2026</sub>
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they

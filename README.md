@@ -5,9 +5,13 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
-  <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
+  <strong>A local-first, open-source bookmark manager for macOS with AI chat, powered by Claude Code or Codex CLI.</strong>
+</p>
+
+<p align="center">
+  Everything you bookmark, in one place you can search, read and listen to.<br>
   X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  The AI runs on the coding CLI you already have. No AI API key, no app account.
 </p>
 
 <p align="center">
@@ -17,6 +21,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -51,6 +56,7 @@ already have installed.
 - [Develop](#develop)
 - [Known gaps](#known-gaps)
 - [Roadmap](#roadmap)
+- [FAQ](#faq)
 - [Credits](#credits)
 
 ---
@@ -587,6 +593,26 @@ These are real and worth fixing before this goes to anyone else's machine:
 
 ---
 
+## FAQ
+
+### How do I search my X (Twitter) bookmarks on a Mac?
+Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli), then search them in
+the app or ask about them in chat, next to everything else you have saved.
+
+### Can I chat with my bookmarks using Claude Code or Codex?
+Yes. The app calls whichever CLI you already have installed, and answers cite the
+bookmarks used. No separate AI API key is needed.
+
+### Is my data private?
+Your library is stored in `~/.tsb/` on your Mac. AI features send the bookmark text they
+work on to your CLI's model provider, and optional ElevenLabs or Sarvam voices send the
+text they read out. See the [Security model](#security-model).
+
+### Is it free?
+The app is MIT licensed. AI features use your own Claude or Codex plan.
+
+---
+
 ## Licence
 
 MIT © Mayank Sagar
@@ -616,6 +642,8 @@ This app stands on other people's work. Thank you.
 
 Built on [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks),
 the browser build of the same app.
+
+<sub>README last updated: 24 December 2026.</sub>
 
 <sub>Screenshots show the bundled sample collection plus public Hacker News stories,
 3Blue1Brown's public playlists and a few web links — not real bookmark data. The

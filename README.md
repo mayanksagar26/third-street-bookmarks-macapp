@@ -5,9 +5,9 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
-  <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
-  X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  <strong>Local-first bookmark manager for macOS with AI chat over everything you save.</strong><br>
+  X (Twitter) bookmarks, Hacker News, YouTube, Instagram saved posts and any link, in one searchable library.<br>
+  Runs on the Claude Code or Codex CLI you already have. No extra API key, no new account.
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -37,21 +38,6 @@ already have installed.
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
 > open the same collection with the same read and favourite history.
-
----
-
-## Contents
-
-- [Install](#install) — download, with your coding CLI, or by hand
-- [What it looks like](#what-it-looks-like)
-- [Sources](#sources) — X, Hacker News, YouTube, Instagram, links
-- [Categorising](#categorising) — regex, Claude, Codex, or Laya trained on your labels
-- [How it fits together](#how-it-fits-together)
-- [Security model](#security-model)
-- [Develop](#develop)
-- [Known gaps](#known-gaps)
-- [Roadmap](#roadmap)
-- [Credits](#credits)
 
 ---
 
@@ -150,6 +136,19 @@ screen works before you connect anything real.
 
 ## What it looks like
 
+### Chat with your bookmarks
+
+Ask questions in plain English; the AI searches your collection and answers in context,
+on your local Claude Code or Codex CLI, citing the bookmarks it used. Chat lives in a
+launcher at the bottom right: it opens a small window beside the feed (⌘K), and full
+screen is one click from its title bar. The ✦ button on any card asks about that card
+there, so the feed you were reading stays put.
+
+![Chat with bookmarks](docs/screenshots/04-chat.png)
+
+<details>
+<summary><b>Full tour: sources, onboarding, stats, podcast, settings</b></summary>
+
 ### One feed, every source
 
 The feed at the top is every source at once. The sidebar lists all of them from the
@@ -184,16 +183,6 @@ you tick.
 Four steps, all skippable.
 
 ![Onboarding](docs/screenshots/01-onboarding.png)
-
-### Chat with your bookmarks
-
-Ask questions in plain English; the AI searches your collection and answers in context,
-on your local Claude Code or Codex CLI, citing the bookmarks it used. Chat lives in a
-launcher at the bottom right: it opens a small window beside the feed (⌘K), and full
-screen is one click from its title bar. The ✦ button on any card asks about that card
-there, so the feed you were reading stays put.
-
-![Chat with bookmarks](docs/screenshots/04-chat.png)
 
 ### Stats and observations
 
@@ -242,6 +231,8 @@ Settings → Appearance offers five: the system font, Inter, a serif for long re
 hand-drawn one, and a monospace. It applies to the text you read, not the chrome — a
 hand-drawn interface is a novelty where a hand-drawn page is a reading choice. All five
 are bundled as latin subsets, so the face you pick is the face you get, with no network.
+
+</details>
 
 ---
 
@@ -353,6 +344,9 @@ re-derive a folder; nothing can touch a favourite.
 
 ## Categorising
 
+<details>
+<summary>Four engines, accuracy figures and Laya setup</summary>
+
 Every bookmark gets one category, and the sidebar's **Categories** list is built from
 them. Four engines, picked in **Settings → AI** or the Sync panel:
 
@@ -387,9 +381,14 @@ faster, offline, without spending a subscription on labelling.
 - **If it isn't set up**, choosing it falls back to the keyword rules rather than failing
   the sync.
 
+</details>
+
 ---
 
 ## How it fits together
+
+<details>
+<summary>Architecture, Rust supervisor and data layout</summary>
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -445,11 +444,17 @@ else lives under `sources/`, one file per source. Ids are namespaced on read
 News item 12345 and tweet 12345 are the same key in `state.db`, and the story silently
 inherits the tweet's read state and favourite folders.
 
-Your bookmarks never leave this directory. Nothing is uploaded anywhere.
+Your library is stored here. The app uploads nothing itself; AI features send the
+bookmark text they need to the provider behind your coding CLI.
+
+</details>
 
 ---
 
 ## Security model
+
+<details>
+<summary>Controls, agent sandboxing and what was tested</summary>
 
 The server holds every bookmark you've saved and can spawn a coding agent on your
 machine. "It's only localhost" is not a threat model, so it's treated as an
@@ -498,9 +503,14 @@ else.
 Verified by attacking a running instance: LAN refused, unauthenticated 401, wrong token
 401, cross-origin 403, rebinding Host 403, `/etc/passwd` and `../..` escapes rejected.
 
+</details>
+
 ---
 
 ## Develop
+
+<details>
+<summary>Run, debug and troubleshoot</summary>
 
 ```bash
 npm run app:dev
@@ -529,9 +539,14 @@ npm run dev
 Server output goes to `~/.tsb/server.log`. If the window shows *"Couldn't start the
 local server"*, that file has the reason — most often Node not being found.
 
+</details>
+
 ---
 
 ## Known gaps
+
+<details>
+<summary>Current limitations</summary>
 
 These are real and worth fixing before this goes to anyone else's machine:
 
@@ -564,9 +579,14 @@ These are real and worth fixing before this goes to anyone else's machine:
   titles are filled in afterwards from oEmbed, bounded at 150 lookups per import. A
   larger Watch Later imports fully but leaves later rows untitled until a re-import.
 
+</details>
+
 ---
 
 ## Roadmap
+
+<details>
+<summary>What comes next</summary>
 
 - **Phase 1 — desktop shell.** ✅ Tauri window, supervised Node sidecar, port injection,
   packaged `.dmg`.
@@ -584,6 +604,28 @@ These are real and worth fixing before this goes to anyone else's machine:
   rather than code changes.
 - **Phase 4 — drop Node.** Port the ~25 Express routes to axum. Single static binary, no
   runtime dependency, universal build.
+
+</details>
+
+---
+
+## FAQ
+
+**How do I search my X (Twitter) bookmarks on a Mac?** Sync them with
+[Field Theory](https://github.com/afar1/fieldtheory-cli), then search, filter or ask
+questions about them here.
+
+**Is it free?** The app is free and MIT licensed. The AI features use your own Claude Code
+or Codex CLI plan.
+
+**Is my data private?** Your library is stored in `~/.tsb/` on your Mac. When you use an AI
+feature, the bookmark text it needs goes to the provider behind your CLI.
+
+**Does it work without AI?** Yes. Search, folders, stats and keyword categorising need no
+AI. The podcast digest is written by the agent; browser voices read it for free.
+
+**Which Macs?** The download is for Apple Silicon on macOS 11 or later. Intel Macs can
+build from source.
 
 ---
 
@@ -621,3 +663,5 @@ the browser build of the same app.
 3Blue1Brown's public playlists and a few web links — not real bookmark data. The
 Instagram entries are fixtures in the export's shape, and the API key shown is a
 placeholder.</sub>
+
+<sub>README last updated: 25 December 2026</sub>

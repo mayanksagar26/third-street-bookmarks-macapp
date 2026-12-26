@@ -5,6 +5,10 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
+  <strong>A local-first bookmark manager for macOS with AI chat, powered by Claude Code or Codex CLI.</strong>
+</p>
+
+<p align="center">
   <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
   X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
   The AI runs on the coding CLI you already have. No API key, no upload, no account.
@@ -17,6 +21,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -48,6 +53,7 @@ already have installed.
 - [Categorising](#categorising) — regex, Claude, Codex, or Laya trained on your labels
 - [How it fits together](#how-it-fits-together)
 - [Security model](#security-model)
+- [FAQ](#faq)
 - [Develop](#develop)
 - [Known gaps](#known-gaps)
 - [Roadmap](#roadmap)
@@ -500,6 +506,25 @@ Verified by attacking a running instance: LAN refused, unauthenticated 401, wron
 
 ---
 
+## FAQ
+
+**How do I search my X (Twitter) bookmarks on a Mac?**
+Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli). They then sit in
+one searchable library with your Hacker News, YouTube, Instagram and web link saves.
+
+**Can I chat with my bookmarks without an API key?**
+Yes. Chat runs on the Claude Code or Codex CLI you already have signed in, and cites the
+bookmarks it used.
+
+**Is my data private?**
+The library is stored in `~/.tsb/` on your Mac, with no account for the app. AI features
+send the relevant bookmark text to your model provider through your CLI.
+
+**Is it free and open source?**
+Yes, MIT licensed. Claude Code, Codex and the optional voice services have their own plans.
+
+---
+
 ## Develop
 
 ```bash
@@ -590,6 +615,8 @@ These are real and worth fixing before this goes to anyone else's machine:
 ## Licence
 
 MIT © Mayank Sagar
+
+<sub>README last updated: 26 December 2026</sub>
 
 ---
 

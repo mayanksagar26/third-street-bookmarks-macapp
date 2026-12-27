@@ -5,9 +5,9 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
-  <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
-  X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  <strong>Local-first AI bookmark manager for macOS.</strong><br>
+  Save X (Twitter), Hacker News, YouTube, Instagram and web links into one searchable library,<br>
+  then chat with it using Claude Code or Codex CLI. No AI API key, no account.
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -29,10 +30,14 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+## Why use it
+
+- **One library for everything you save.** X bookmarks, Hacker News stories, YouTube playlists and Watch Later, Instagram saved posts, any URL.
+- **Chat with your bookmarks.** Answers cite the saves they came from.
+- **Bring your own agent.** AI runs on the [Claude Code](https://claude.ai/code) or [Codex CLI](https://github.com/openai/codex) you already have.
+- **Offline auto-categorising.** Keyword rules, or a local model trained on your own labels.
+- **Listen to your reading list.** Turn any slice into an audio digest.
+- **Your data stays in `~/.tsb`.** No Third Street server. AI features send the text they work on to your CLI's model provider.
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
@@ -48,6 +53,7 @@ already have installed.
 - [Categorising](#categorising) — regex, Claude, Codex, or Laya trained on your labels
 - [How it fits together](#how-it-fits-together)
 - [Security model](#security-model)
+- [FAQ](#faq)
 - [Develop](#develop)
 - [Known gaps](#known-gaps)
 - [Roadmap](#roadmap)
@@ -150,6 +156,9 @@ screen works before you connect anything real.
 
 ## What it looks like
 
+<details>
+<summary><strong>Full tour with screenshots</strong>: feed, sources, chat, stats, podcast, settings</summary>
+
 ### One feed, every source
 
 The feed at the top is every source at once. The sidebar lists all of them from the
@@ -242,6 +251,8 @@ Settings → Appearance offers five: the system font, Inter, a serif for long re
 hand-drawn one, and a monospace. It applies to the text you read, not the chrome — a
 hand-drawn interface is a novelty where a hand-drawn page is a reading choice. All five
 are bundled as latin subsets, so the face you pick is the face you get, with no network.
+
+</details>
 
 ---
 
@@ -500,6 +511,18 @@ Verified by attacking a running instance: LAN refused, unauthenticated 401, wron
 
 ---
 
+## FAQ
+
+**Can I search my X (Twitter) bookmarks offline?** Yes. Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli), then browse and search them on your Mac.
+
+**Do I need an OpenAI or Anthropic API key?** No. AI features use your installed Claude Code or Codex CLI. A YouTube API key is only needed to import public playlists by link.
+
+**Is it free and open source?** Yes, MIT licensed.
+
+**Does it run on Windows, Linux or Intel Macs?** The download is for Apple Silicon. Intel Macs can build from source. Windows and Linux are not supported.
+
+---
+
 ## Develop
 
 ```bash
@@ -586,6 +609,8 @@ These are real and worth fixing before this goes to anyone else's machine:
   runtime dependency, universal build.
 
 ---
+
+<sub>Last updated: 27 December 2026</sub>
 
 ## Licence
 

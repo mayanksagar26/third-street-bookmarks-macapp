@@ -5,6 +5,10 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
+  Open-source, local-first bookmark manager for macOS, with AI chat through Claude Code or Codex CLI.
+</p>
+
+<p align="center">
   <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
   X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
   The AI runs on the coding CLI you already have. No API key, no upload, no account.
@@ -17,6 +21,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -29,10 +34,11 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+Third Street Bookmarks is a native macOS app (Tauri 2) that gathers your X
+(Twitter) bookmarks, Hacker News saves, YouTube playlists, Instagram saved posts
+and any link into one searchable, categorised, listenable library. The library
+stays on your Mac. The AI features — chat, explanations, podcast digests — run on
+Claude Code or Codex CLI, whichever you already have installed.
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
@@ -48,6 +54,7 @@ already have installed.
 - [Categorising](#categorising) — regex, Claude, Codex, or Laya trained on your labels
 - [How it fits together](#how-it-fits-together)
 - [Security model](#security-model)
+- [FAQ](#faq)
 - [Develop](#develop)
 - [Known gaps](#known-gaps)
 - [Roadmap](#roadmap)
@@ -500,6 +507,32 @@ Verified by attacking a running instance: LAN refused, unauthenticated 401, wron
 
 ---
 
+## FAQ
+
+### How do I search my X (Twitter) bookmarks on a Mac?
+
+Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli), then search
+them in the app or ask questions about them in chat.
+
+### Do I need an AI API key?
+
+No. The AI features use your existing Claude Code or Codex CLI. A YouTube API key is
+needed only to import playlists by link, and ElevenLabs or Sarvam keys only if you
+want their voices.
+
+### Is my data private?
+
+Your library is stored in `~/.tsb` and there is no account. When you use the AI
+features, the bookmark text in the prompt goes to your CLI's model provider
+(Anthropic or OpenAI).
+
+### Does it work without AI?
+
+Yes. Browsing, saving, folders, stats and keyword categorising work without a coding
+CLI.
+
+---
+
 ## Develop
 
 ```bash
@@ -590,6 +623,8 @@ These are real and worth fixing before this goes to anyone else's machine:
 ## Licence
 
 MIT © Mayank Sagar
+
+<sub>README last updated: 28 December 2026</sub>
 
 ---
 

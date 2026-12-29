@@ -5,9 +5,9 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
-  <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
-  X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  <strong>A local-first bookmark manager for macOS with AI chat.</strong><br>
+  X (Twitter) bookmarks, Hacker News, YouTube, Instagram saves and any link in one searchable library.<br>
+  The AI runs on your Claude Code or Codex CLI. No extra AI API key, no app account.
 </p>
 
 <p align="center">
@@ -29,10 +29,16 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+Third Street Bookmarks is a free, open-source (MIT) Mac app, built with Tauri and
+React, that gathers everything you bookmark into one searchable, categorised,
+listenable library. Your library is stored on your Mac. The AI features (chat,
+explanations, podcast digests) run on Claude Code or Codex, whichever you already
+have installed, so the bookmark text they work on goes to that provider.
+
+**Good for:** searching old X bookmarks · asking questions about what you saved ·
+keeping reading lists, playlists and saved posts in one place.
+
+<sub>Last updated: 29 December 2026 · latest release: v1.2.0 (Apple Silicon)</sub>
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
@@ -445,7 +451,9 @@ else lives under `sources/`, one file per source. Ids are namespaced on read
 News item 12345 and tweet 12345 are the same key in `state.db`, and the story silently
 inherits the tweet's read state and favourite folders.
 
-Your bookmarks never leave this directory. Nothing is uploaded anywhere.
+The app keeps your library in this directory and has no server of its own to upload it to.
+AI features send the text they work on to the provider behind your CLI, and the optional
+ElevenLabs and Sarvam voices receive the text they read aloud.
 
 ---
 

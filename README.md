@@ -2,12 +2,12 @@
   <img src="src-tauri/icons/icon.png" width="128" height="128" alt="Third Street Bookmarks">
 </p>
 
-<h1 align="center">Third Street Bookmarks</h1>
+<h1 align="center">Third Street Bookmarks: a local-first AI bookmark manager for macOS</h1>
 
 <p align="center">
   <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
   X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  The AI runs on the Claude Code or Codex CLI you already have. No separate AI API key, no app account.
 </p>
 
 <p align="center">
@@ -29,10 +29,16 @@
 
 ![The feed](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+Third Street Bookmarks is an open-source (MIT) bookmark manager for Mac, built with
+Tauri 2 and React. It gathers your X (Twitter) bookmarks, Hacker News stories, YouTube
+videos and playlists, Instagram saved posts and loose links into one searchable,
+categorised library stored in `~/.tsb`.
+
+- **Chat with your bookmarks:** answers cite the items they came from.
+- **Listen to them:** turn any slice of your library into a podcast-style audio digest.
+- **Auto-categorise:** keyword rules, Claude, Codex, or a local model trained on your labels.
+- **Keep your library local:** it lives on your Mac. AI features send the relevant text to
+  your chosen CLI's provider, and optional cloud voices to ElevenLabs or Sarvam.
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
@@ -44,6 +50,7 @@ already have installed.
 
 - [Install](#install) — download, with your coding CLI, or by hand
 - [What it looks like](#what-it-looks-like)
+- [FAQ](#faq)
 - [Sources](#sources) — X, Hacker News, YouTube, Instagram, links
 - [Categorising](#categorising) — regex, Claude, Codex, or Laya trained on your labels
 - [How it fits together](#how-it-fits-together)
@@ -242,6 +249,20 @@ Settings → Appearance offers five: the system font, Inter, a serif for long re
 hand-drawn one, and a monospace. It applies to the text you read, not the chrome — a
 hand-drawn interface is a novelty where a hand-drawn page is a reading choice. All five
 are bundled as latin subsets, so the face you pick is the face you get, with no network.
+
+---
+
+## FAQ
+
+**How do I search my X (Twitter) bookmarks on a Mac?** Sync them with
+[Field Theory](https://github.com/afar1/fieldtheory-cli), then search or chat with them here.
+
+**Do I need an OpenAI or Anthropic API key?** No. AI features use the Claude Code or Codex
+CLI you are already signed in to.
+
+**Does it work without AI?** Yes. The library and keyword categorising need neither CLI.
+
+**Is it free?** Yes, the code is MIT licensed.
 
 ---
 
@@ -590,6 +611,8 @@ These are real and worth fixing before this goes to anyone else's machine:
 ## Licence
 
 MIT © Mayank Sagar
+
+<sub>README last updated: 31 December 2026</sub>
 
 ---
 

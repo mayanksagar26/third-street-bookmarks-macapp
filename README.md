@@ -2,12 +2,12 @@
   <img src="src-tauri/icons/icon.png" width="128" height="128" alt="Third Street Bookmarks">
 </p>
 
-<h1 align="center">Third Street Bookmarks</h1>
+<h1 align="center">Third Street Bookmarks: local-first AI bookmark manager for macOS</h1>
 
 <p align="center">
   <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
-  X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
-  The AI runs on the coding CLI you already have. No API key, no upload, no account.
+  X (Twitter), Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
+  The AI runs on the Claude Code or Codex CLI you already have. No extra API key, no account.
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -27,12 +28,16 @@
   <img src="https://img.shields.io/badge/license-MIT-black" alt="MIT">
 </p>
 
-![The feed](docs/screenshots/02-feed.png)
+![Third Street Bookmarks feed with X, Hacker News, YouTube, Instagram and saved links](docs/screenshots/02-feed.png)
 
-A native macOS app that gathers everything you bookmark into one searchable,
-categorised, listenable library. Everything stays on your Mac. The AI features —
-chat, explanations, podcast digests — run on Claude Code or Codex, whichever you
-already have installed.
+**Third Street Bookmarks is a free, open-source macOS app for people who save more than
+they ever reread.** It is built with Tauri 2 and React, and keeps your library on your Mac.
+
+- 🔎 **One library:** X bookmarks, Hacker News, YouTube playlists, Instagram saves and any URL
+- 💬 **Chat with your bookmarks:** answers cite what they used, via Claude Code or Codex
+- 🎧 **Bookmark podcast:** turn saved reading into an audio digest
+- 🏷️ **Auto-categorise:** keyword rules, your CLI, or a local model trained on your labels
+- 🔒 **Local-first:** plain files and SQLite in `~/.tsb`, with a documented [security model](#security-model)
 
 > Prefer the browser? [third-street-bookmarks](https://github.com/mayanksagar26/third-street-bookmarks)
 > is the same app served from a small local server. Both builds share `~/.tsb`, so they
@@ -50,6 +55,7 @@ already have installed.
 - [Security model](#security-model)
 - [Develop](#develop)
 - [Known gaps](#known-gaps)
+- [FAQ](#faq)
 - [Roadmap](#roadmap)
 - [Credits](#credits)
 
@@ -179,6 +185,9 @@ you tick.
 
 ![Instagram export import](docs/screenshots/09-instagram.png)
 
+<details>
+<summary><strong>More screenshots:</strong> onboarding, chat, stats, podcast, tools, settings</summary>
+
 ### Onboarding
 
 Four steps, all skippable.
@@ -242,6 +251,8 @@ Settings → Appearance offers five: the system font, Inter, a serif for long re
 hand-drawn one, and a monospace. It applies to the text you read, not the chrome — a
 hand-drawn interface is a novelty where a hand-drawn page is a reading choice. All five
 are bundled as latin subsets, so the face you pick is the face you get, with no network.
+
+</details>
 
 ---
 
@@ -584,6 +595,31 @@ These are real and worth fixing before this goes to anyone else's machine:
   rather than code changes.
 - **Phase 4 — drop Node.** Port the ~25 Express routes to axum. Single static binary, no
   runtime dependency, universal build.
+
+---
+
+## FAQ
+
+**Is there a local-first alternative to cloud bookmark managers?**
+That is what this is: no account and no hosted library. Your collection lives in `~/.tsb`.
+
+**Does anything leave my Mac?**
+Your library is not uploaded to a server of ours. Features that use the network do send
+data: AI chat, explanations and AI categorising pass bookmark text to Claude or Codex,
+optional ElevenLabs or Sarvam voices receive the text they read, and imports fetch from
+Hacker News, YouTube and the links you paste.
+
+**Do I need an API key?**
+Not for AI: it uses your Claude Code or Codex CLI. Only public YouTube playlist import
+needs a (YouTube) key.
+
+**Can I search and chat with my Twitter/X bookmarks?**
+Yes. Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli), then search or
+ask questions about them.
+
+**Does it run on Intel Macs, Windows or Linux?**
+The download is Apple Silicon only. Intel Macs can build from source. There is no Windows
+or Linux build of this app.
 
 ---
 

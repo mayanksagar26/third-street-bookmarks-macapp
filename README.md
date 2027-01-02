@@ -5,6 +5,10 @@
 <h1 align="center">Third Street Bookmarks</h1>
 
 <p align="center">
+  A local-first bookmark manager for macOS with AI chat over everything you've saved.
+</p>
+
+<p align="center">
   <strong>Everything you bookmark, in one place you can search, read and listen to.</strong><br>
   X, Hacker News, YouTube, Instagram and any loose link — one categorised library on your Mac.<br>
   The AI runs on the coding CLI you already have. No API key, no upload, no account.
@@ -17,6 +21,7 @@
   <a href="#sources">Sources</a> ·
   <a href="#categorising">Categorising</a> ·
   <a href="#security-model">Security</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
@@ -48,6 +53,7 @@ already have installed.
 - [Categorising](#categorising) — regex, Claude, Codex, or Laya trained on your labels
 - [How it fits together](#how-it-fits-together)
 - [Security model](#security-model)
+- [FAQ](#faq)
 - [Develop](#develop)
 - [Known gaps](#known-gaps)
 - [Roadmap](#roadmap)
@@ -497,6 +503,35 @@ else.
 
 Verified by attacking a running instance: LAN refused, unauthenticated 401, wrong token
 401, cross-origin 403, rebinding Host 403, `/etc/passwd` and `../..` escapes rejected.
+
+---
+
+## FAQ
+
+### How do I search my X (Twitter) bookmarks on a Mac?
+
+Sync them with [Field Theory](https://github.com/afar1/fieldtheory-cli), then search them
+here or ask questions about them in chat. Answers cite the bookmarks they used.
+
+### Can I chat with my bookmarks without an API key?
+
+Yes. Chat, explanations and podcast digests run on the
+[Claude Code](https://claude.ai/code) or [Codex CLI](https://github.com/openai/codex)
+you already have signed in. That CLI's own plan and usage limits apply.
+
+### Where is my data?
+
+Your library is stored on your Mac in `~/.tsb`, with no account to create. When you use
+an AI feature, the relevant bookmark text goes to your CLI's model provider. Optional
+ElevenLabs or Sarvam voices receive the podcast script.
+
+### Which sources can I save from?
+
+X, Hacker News, YouTube, Instagram and any URL. See [Sources](#sources).
+
+### Is it free and open source?
+
+Yes, under the [MIT licence](LICENSE).
 
 ---
 
